@@ -1,0 +1,4 @@
+# For portable mock-export and repository checks; QGIS is not installed through pip.
+# Native tests use the Python/NumPy/GDAL supplied with QGIS instead.
+numpy==2.4.6
+PyYAML==6.0.3

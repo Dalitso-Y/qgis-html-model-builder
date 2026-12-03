@@ -1,0 +1,12 @@
+[general]
+name=HTML model builder
+description=Export interactive, offline 3D terrain and vector GIS models as HTML.
+about=Builds portable 3D WebGL visualizations from DEMs, contours and vector layers with styling, search, popups and configurable project metrics.
+version=1.3.1
+author=Dalitso Yambani
+qgisMinimumVersion=4.0
+qgisMaximumVersion=4.99
+category=Web
+tags=webmap,terrain modelling,html,dem,topography,3d,gis
+icon=icon.png
+experimental=True
